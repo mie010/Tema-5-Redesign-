@@ -1,0 +1,60 @@
+// 1. Include functions first (so you can manipulate colors, SVGs, calc, etc)
+@import "../node_modules/bootstrap/scss/functions";
+
+// 2. Include any default variable overrides here
+$link-decoration: none;
+$primary: green;
+
+// 3. Include remainder of required Bootstrap stylesheets
+@import "../node_modules/bootstrap/scss/variables";
+@import "../node_modules/bootstrap/scss/variables-dark";
+
+// 4. Include any default map overrides here
+$custom-colors: (
+	"farve": $cyan-400,
+);
+
+$theme-colors: map-merge($theme-colors, $custom-colors);
+
+@import "bootstrapComponents";
+
+// 5. Du kan lave styling her...
+
+.navbar-nav {
+  width: 100%;
+  justify-content: space-evenly;
+}
+.navbar-nav {
+  background-color: #603F2C !important;
+  width: 100% ;
+}
+.navbar {
+  background-color: #603F2C !important;
+}
+
+.logo-container {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.logo-container img {
+  width: 90%;
+  height: auto;
+}
+
+.logo-container {
+  background-color: #603F2C;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.logo-container img {
+  width: 90%;
+  height: auto;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #446726 !important;
+}
+
